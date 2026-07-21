@@ -1,0 +1,208 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-image: url(god\ of\ war.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+    
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}  
+
+/* NAVIGATION BAR */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e63946;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e63946;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: url("god-of-war.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    background: rgba(0,0,0,0.5);
+    padding: 20px 40px;
+    border-radius: 8px;
+    font-size: 48px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 80px 10%;
+}
+
+.section h2 {
+    color: #e63946;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* FEATURES GRID */
+.features-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.box {
+    padding: 20px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.box h3 {
+    margin-bottom: 10px;
+    color: #e63946;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+/* GAMEPLAY VIDEO */
+.gameplay-video {
+    margin-top: 50px;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+.gameplay-video h3 {
+    color: #e63946;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.gameplay-video video {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+}
+
+.gameplay-video p {
+    margin-top: 15px;
+    font-size: 16px;
+}
+  
+/* CHARACTERS TABLE */
+.characters-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.characters-table thead {
+    background: rgba(230, 57, 70, 0.2);
+}
+
+.characters-table th {
+    padding: 15px;
+    text-align: left;
+    color: #e63946;
+    font-weight: bold;
+    border-bottom: 2px solid #e63946;
+}
+
+.characters-table td {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.character-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid #e63946;
+}
+
+.characters-table tbody tr:hover {
+    background: rgba(230, 57, 70, 0.1);
+    transition: 0.3s;
+}
+
+.characters-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    margin-top: 40px;
+    font-size: 14px;
+}
+ 
+.gameplay-box video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: block;
+}
+               
